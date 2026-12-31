@@ -2,7 +2,7 @@ import sys
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+sys.path.insert(0, str(Pathh__file__).resolve().parent.parent / "src"))
 import observe as o
 
 
@@ -38,6 +38,7 @@ class TestBahrainSeismic(unittest.TestCase):
         self.assertFalse(o.bahrain_alert(4.0, 500.0))
 
     def test_alert_would_fire_at_zero_threshold(self):
+        # sanity: function returns bool
         self.assertIsInstance(o.bahrain_alert(0.0, 500.0), bool)
 
 
@@ -63,3 +64,4 @@ class TestMonacoAir(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+PY

@@ -8,9 +8,9 @@
   "elevation": 74.0,
   "hourly_units": {
     "time": "iso8601",
-    "pm2_5": "µg/m³",
-    "pm10": "µg/m³",
-    "nitrogen_dioxide": "µg/m³"
+    "pm2_5": "\u03bcg/m\u00b3",
+    "pm10": "\u03bcg/m\u00b3",
+    "nitrogen_dioxide": "\u03bcg/m\u00b3"
   },
   "hourly": {
     "time": [
