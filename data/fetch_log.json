@@ -1,0 +1,20 @@
+{
+  "fetch_utc": "2026-12-31T04:35:14Z",
+  "sources": [
+    {
+      "name": "Open-Meteo Forecast Kuwait",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=29.3759&longitude=47.9774&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m&forecast_days=1&timezone=UTC",
+      "file": "data/openmeteo_kuwait.json"
+    },
+    {
+      "name": "USGS Earthquake (Bahrain 500km 7d)",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&latitude=26.0667&longitude=50.5577&maxradiuskm=500&starttime=2026-12-24&endtime=2026-12-31&orderby=time&limit=100",
+      "file": "data/usgs_bahrain.json"
+    },
+    {
+      "name": "Open-Meteo Air Quality Monaco",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=43.7384&longitude=7.4246&hourly=pm2_5,pm10,nitrogen_dioxide&forecast_days=1&timezone=UTC",
+      "file": "data/openmeteo_monaco_aq.json"
+    }
+  ]
+}
